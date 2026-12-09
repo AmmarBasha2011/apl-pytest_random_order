@@ -1,20 +1,20 @@
 {
-  "name": "pytest_random_order",
-  "package": "pytest-random-order",
-  "version": "1.0.0",
-  "title": "مكتبة pytest_random_order — مكتبة random_order للغة APL للغة APL",
-  "description": "مكتبة random_order للغة APL. كلمات عربية للغة APL تلف حزمة random_order.",
-  "entry": "pytest_random_order_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytest-random-order"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytest_random_order"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_random_order"
+ "name": "pytest_random_order",
+ "package": "pytest-random-order",
+ "version": "1.0.0",
+ "title": "مكتبة pytest_random_order للغة APL",
+ "description": "مكتبة random_order للغة APL. كلمات عربية للغة APL تلف حزمة random_order.",
+ "entry": "pytest_random_order_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytest-random-order"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytest_random_order"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytest_random_order"
 }
